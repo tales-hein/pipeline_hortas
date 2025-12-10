@@ -5,11 +5,11 @@ Este documento descreve como os coletores de telemetria das hortas podem interag
 
 ### Diagrama pipeline sugerido I
 
-![Pipeline sugerido II](arch_macro_horta_pipe_1.jpg)
+![Pipeline sugerido II](arch_macro_horta_pipe_1.png)
 
 ### Diagrama pipeline sugerido II
 
-![Pipeline sugerido II](arch_macro_horta_pipe_2.jpg)
+![Pipeline sugerido II](arch_macro_horta_pipe_2.png)
 
 ---
 
