@@ -49,8 +49,6 @@ Esse canal permite controle remoto e atualização dinâmica dos coletores.
 
 A aplicação **horta_mqtt_connector** é responsável por toda a ingestão de dados e comunicação com os coletores.
 
-Ela **SUBSCREVE**:
-
 | Tópico                | Finalidade                                                                     |
 | --------------------- | ------------------------------------------------------------------------------ |
 | **horta/+/connect**   | Detecta novos coletores, registra no banco e atualiza estado de conexão dos dispositivos, caso seja necessário enviar configurações também serve como indicador de que o coletor está pronto para receber dados. |
